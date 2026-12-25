@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout
+  title="Ngoding Privacy Policy | Taufiq Septryana"
+  description="What Ngoding reads from YouTube, how to revoke access and how to request deletion of your data."
+>
+  <Header />
+  <article class="mx-auto max-w-3xl px-5 sm:px-8 py-10 sm:py-16">
+    <h1 class="text-3xl sm:text-4xl font-bold">Ngoding Privacy Policy</h1>
+    <p class="mt-3 mb-8 text-sm text-neutral-600 dark:text-neutral-400">
+      Last updated <time datetime="2026-12-25">December 25, 2026</time>
+    </p>
+
+    <div class="prose prose-neutral dark:prose-invert max-w-none
+                prose-headings:text-foreground prose-h2:text-xl sm:prose-h2:text-2xl
+                prose-a:text-primary-700 dark:prose-a:text-primary-400 prose-a:underline-offset-4">
+      <p>
+        I’m Taufiq Septryana, the developer of Ngoding. This policy covers
+        Ngoding’s read-only YouTube integration and visits to my website,
+        taufiqseptryana.com.
+      </p>
+
+      <h2>What Ngoding reads from YouTube</h2>
+      <p>
+        Ngoding uses YouTube API Services (YouTube Data API v3) to display your
+        channel name and ID, along with video titles and descriptions. This
+        includes details about music videos. Ngoding doesn’t download audio or
+        video files.
+      </p>
+      <p>
+        If you approve read-only access, Google gives Ngoding an OAuth token
+        to request these details without seeing your Google password. This
+        permission doesn’t allow Ngoding to upload, edit or delete content on
+        your channel.
+      </p>
+      <p>
+        By using Ngoding, you agree to the
+        <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+        <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>
+        explains how Google handles your information.
+      </p>
+
+      <h2>How I use and share your data</h2>
+      <p>
+        Ngoding sends requests to Google over HTTPS and uses the results only
+        to show you the channel and video details you request. I don’t sell
+        your YouTube data, use it for advertising or share it with other users.
+      </p>
+      <p>
+        I limit the use and transfer of Google user data to the purposes
+        described here, in accordance with the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>
+        and its Limited Use requirements.
+      </p>
+
+      <h2>Data retention and deletion</h2>
+      <p>
+        Ngoding may keep an OAuth token only while it needs authorized access.
+        If Ngoding saves a temporary copy of channel or video details, it must
+        refresh or delete that copy within 30 days.
+      </p>
+      <p>
+        To stop future access, open your
+        <a href="https://security.google.com/settings/security/permissions">Google Account permissions</a>,
+        select Ngoding and remove its access. I’ll delete any data obtained
+        through that connection as soon as possible, within 30 days of revocation.
+      </p>
+      <p>
+        You can also <a href="#contact">request deletion</a> directly. I’ll
+        delete any stored YouTube data associated with your request within
+        seven days. This leaves your channel and videos intact. To remove
+        content from YouTube, use YouTube’s own controls.
+      </p>
+
+      <h2>Site visits and analytics</h2>
+      <p>
+        You can browse this site without connecting your Google Account.
+        My hosting provider receives your IP address and browser information
+        to deliver the pages you request. Your browser also sends this
+        information to Google when it loads fonts from Google Fonts.
+      </p>
+      <p>
+        I use Google Analytics to understand which pages people visit and
+        how they find the site. Google Analytics may use cookies to distinguish
+        visits. If you switch between light and dark mode, the site saves
+        that preference in your browser’s local storage.
+      </p>
+
+      <h2 id="contact" class="scroll-mt-24">Privacy questions and requests</h2>
+      <p>
+        For questions, complaints or deletion requests, send me a private
+        message on <a href="https://linkedin.com/in/taufiqseptryana">LinkedIn</a>.
+        Include the channel URL or page your request concerns. Please don’t
+        send passwords or access tokens.
+      </p>
+    </div>
+  </article>
+  <Footer />
+</BaseLayout>
